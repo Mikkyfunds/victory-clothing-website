@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Single Breasted Suits</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+/* HERO AD */
+
+.hero{
+min-height:70vh;
+padding:40px 20px;
+background:url("https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?q=80&w=1600&auto=format&fit=crop") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,.6);
+padding:40px;
+border-radius:15px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+margin:15px 0;
+}
+
+.btn{
+background:#d4af37;
+border:none;
+padding:12px 25px;
+cursor:pointer;
+font-weight:bold;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:60px 5%;
+}
+
+.products h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.content{
+padding:15px;
+}
+
+.content h3{
+margin-bottom:10px;
+font-size:16px;
+line-height:1.4;
+}
+.price{
+color:#d4af37;
+font-size:20px;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.cart-btn{
+width:100%;
+padding:12px;
+background:#111;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:35px;
+}
+
+.card img{
+height:260px;
+}
+
+}
+@media(max-width:480px){
+.hero h1{
+font-size:28px;
+}
+
+.hero-content{
+padding:20px;
+}
+}
+@media(max-width:480px){
+
+.hero{
+min-height:60vh;
+padding:20px;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+.hero-content{
+padding:20px;
+}
+
+.card img{
+height:220px;
+}
+
+.content h3{
+font-size:15px;
+}
+
+.price{
+font-size:18px;
+}
+
+.cart-btn{
+padding:10px;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- ADVERTISEMENT -->
+
+<section class="hero">
+<div class="hero-content">
+<h1>Luxury Double Breasted Suits</h1>
+<p>Look Elegant. Dress Like A Gentleman.</p>
+<button class="btn">Shop Collection</button>
+</div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products">
+
+<h2>Double Breasted Suit Collection</h2>
+
+<div class="grid">
+
+<!-- SUIT 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?q=80&w=900&auto=format&fit=crop">
+<div class="content">
+<h3>Classic Black Suit</h3>
+<div class="price">₦180,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?q=80&w=900&auto=format&fit=crop">
+<div class="content">
+<h3>Navy Blue Suit</h3>
+<div class="price">₦220,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=900&auto=format&fit=crop">
+<div class="content">
+<h3>Royal Grey Suit</h3>
+<div class="price">₦195,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=900&auto=format&fit=crop">
+<div class="content">
+<h3>Luxury Brown Suit</h3>
+<div class="price">₦210,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 5 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=900&auto=format&fit=crop">
+<div class="content">
+<h3>Premium White Suit</h3>
+<div class="price">₦250,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 6 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=900&auto=format&fit=crop">
+<div class="content">
+<h3>Executive Suit</h3>
+<div class="price">₦230,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+<!-- SUIT 7 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=7">
+<div class="content">
+<h3>Italian Navy Suit</h3>
+<div class="price">₦240,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 8 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=8">
+<div class="content">
+<h3>Royal Blue Suit</h3>
+<div class="price">₦225,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 9 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=9">
+<div class="content">
+<h3>Wine Double Suit</h3>
+<div class="price">₦210,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 10 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=10">
+<div class="content">
+<h3>Charcoal Grey Suit</h3>
+<div class="price">₦235,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 11 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=11">
+<div class="content">
+<h3>Luxury Black Gold Suit</h3>
+<div class="price">₦260,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 12 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=12">
+<div class="content">
+<h3>Classic Cream Suit</h3>
+<div class="price">₦200,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 13 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=13">
+<div class="content">
+<h3>Executive Brown Suit</h3>
+<div class="price">₦245,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 14 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=14">
+<div class="content">
+<h3>Premium White Suit</h3>
+<div class="price">₦280,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 15 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=15">
+<div class="content">
+<h3>Luxury Ash Suit</h3>
+<div class="price">₦220,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 16 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=16">
+<div class="content">
+<h3>Modern Gentleman Suit</h3>
+<div class="price">₦255,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 17 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=17">
+<div class="content">
+<h3>Dark Green Suit</h3>
+<div class="price">₦230,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 18 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=18">
+<div class="content">
+<h3>Luxury Maroon Suit</h3>
+<div class="price">₦215,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 19 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=19">
+<div class="content">
+<h3>Wedding Special Suit</h3>
+<div class="price">₦300,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 20 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=20">
+<div class="content">
+<h3>Luxury Groom Suit</h3>
+<div class="price">₦320,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 21 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=21">
+<div class="content">
+<h3>Designer Navy Suit</h3>
+<div class="price">₦250,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 22 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=22">
+<div class="content">
+<h3>Premium Office Suit</h3>
+<div class="price">₦205,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 23 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=23">
+<div class="content">
+<h3>Elegant Grey Suit</h3>
+<div class="price">₦225,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 24 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=24">
+<div class="content">
+<h3>Luxury Business Suit</h3>
+<div class="price">₦275,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 25 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=25">
+<div class="content">
+<h3>Gentleman Elite Suit</h3>
+<div class="price">₦295,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 26 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=26">
+<div class="content">
+<h3>Luxury Executive Suit</h3>
+<div class="price">₦270,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+<!-- SUIT 27 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=27">
+<div class="content">
+<h3>Midnight Black Suit</h3>
+<div class="price">₦285,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 28 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=28">
+<div class="content">
+<h3>Italian Grey Suit</h3>
+<div class="price">₦245,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 29 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=29">
+<div class="content">
+<h3>Luxury Burgundy Suit</h3>
+<div class="price">₦310,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 30 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=30">
+<div class="content">
+<h3>Royal Executive Suit</h3>
+<div class="price">₦290,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 31 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=31">
+<div class="content">
+<h3>Premium Ash Suit</h3>
+<div class="price">₦225,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 32 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=32">
+<div class="content">
+<h3>Luxury Wedding Suit</h3>
+<div class="price">₦350,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 33 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=33">
+<div class="content">
+<h3>Gentleman Navy Suit</h3>
+<div class="price">₦260,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 34 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=34">
+<div class="content">
+<h3>Classic Office Suit</h3>
+<div class="price">₦210,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 35 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=35">
+<div class="content">
+<h3>Luxury Cream Suit</h3>
+<div class="price">₦275,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 36 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=36">
+<div class="content">
+<h3>Designer Brown Suit</h3>
+<div class="price">₦255,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 37 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=37">
+<div class="content">
+<h3>Modern White Suit</h3>
+<div class="price">₦300,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 38 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=38">
+<div class="content">
+<h3>Premium Black Suit</h3>
+<div class="price">₦235,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 39 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=39">
+<div class="content">
+<h3>Executive Blue Suit</h3>
+<div class="price">₦280,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 40 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=40">
+<div class="content">
+<h3>Business Elite Suit</h3>
+<div class="price">₦295,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 41 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=41">
+<div class="content">
+<h3>Luxury Forest Green Suit</h3>
+<div class="price">₦270,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 42 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=42">
+<div class="content">
+<h3>Diamond Collection Suit</h3>
+<div class="price">₦390,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 43 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=43">
+<div class="content">
+<h3>Luxury Champagne Suit</h3>
+<div class="price">₦330,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 44 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=44">
+<div class="content">
+<h3>Executive Silver Suit</h3>
+<div class="price">₦310,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 45 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=45">
+<div class="content">
+<h3>Luxury Gentleman Suit</h3>
+<div class="price">₦340,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 46 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=46">
+<div class="content">
+<h3>Presidential Double Suit</h3>
+<div class="price">₦420,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+<!-- SUIT 47 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=47">
+<div class="content">
+<h3>Luxury Midnight Suit</h3>
+<div class="price">₦265,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 48 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=48">
+<div class="content">
+<h3>Royal Black Edition</h3>
+<div class="price">₦280,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 49 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=49">
+<div class="content">
+<h3>Executive White Suit</h3>
+<div class="price">₦300,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 50 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=50">
+<div class="content">
+<h3>Italian Luxury Suit</h3>
+<div class="price">₦350,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 51 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=51">
+<div class="content">
+<h3>Classic Navy Elite</h3>
+<div class="price">₦240,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 52 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=52">
+<div class="content">
+<h3>Business Pro Suit</h3>
+<div class="price">₦225,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 53 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=53">
+<div class="content">
+<h3>Luxury Chocolate Suit</h3>
+<div class="price">₦275,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 54 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=54">
+<div class="content">
+<h3>Premium Office Wear</h3>
+<div class="price">₦210,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 55 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=55">
+<div class="content">
+<h3>Luxury Maroon Elite</h3>
+<div class="price">₦295,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 56 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=56">
+<div class="content">
+<h3>Gentleman's Choice</h3>
+<div class="price">₦260,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 57 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=57">
+<div class="content">
+<h3>Luxury Green Suit</h3>
+<div class="price">₦255,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 58 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=58">
+<div class="content">
+<h3>Executive Silver Wear</h3>
+<div class="price">₦320,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 59 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=59">
+<div class="content">
+<h3>Classic Ash Suit</h3>
+<div class="price">₦215,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 60 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=60">
+<div class="content">
+<h3>Wedding Collection Suit</h3>
+<div class="price">₦390,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 61 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=61">
+<div class="content">
+<h3>Black Diamond Suit</h3>
+<div class="price">₦450,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 62 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=62">
+<div class="content">
+<h3>Modern Luxury Fit</h3>
+<div class="price">₦285,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 63 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=63">
+<div class="content">
+<h3>Premium Royal Suit</h3>
+<div class="price">₦310,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 64 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=64">
+<div class="content">
+<h3>Luxury Cream Elite</h3>
+<div class="price">₦295,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 65 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=65">
+<div class="content">
+<h3>Italian Grey Luxury</h3>
+<div class="price">₦275,000</div>
+</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+
+<!-- SUIT 66 -->
+<div class="card">
+<img src="Luxury Executive Black.jpg">
+<div class="content">
+<h3>Luxury Executive Black</h3>
+<div class="price">₦340,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 67 -->
+<div class="card">
+<img src="Golden Edition Suit.jpg">
+<div class="content">
+<h3>Golden Edition Suit</h3>
+<div class="price">₦420,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 68 -->
+<div class="card">
+<img src="Premium Wedding Wear.jpg">
+<div class="content">
+<h3>Premium Wedding Wear</h3>
+<div class="price">₦365,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 69 -->
+<div class="card">
+<img src="Luxury Brown Elite.jpg">
+<div class="content">
+<h3>Luxury Brown Elite</h3>
+<div class="price">₦290,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 70 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=70">
+<div class="content">
+<h3>Presidential Collection</h3>
+<div class="price">₦500,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 71 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=71">
+<div class="content">
+<h3>Designer Navy Elite</h3>
+<div class="price">₦285,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 72 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=72">
+<div class="content">
+<h3>Luxury Signature Suit</h3>
+<div class="price">₦335,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 73 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=73">
+<div class="content">
+<h3>Modern Executive Wear</h3>
+<div class="price">₦245,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 74 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=74">
+<div class="content">
+<h3>Diamond Executive Suit</h3>
+<div class="price">₦470,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 75 -->
+<div class="card">
+<img src="https://picsum.photos/400/500?random=75">
+<div class="content">
+<h3>Luxury Groom Collection</h3>
+<div class="price">₦390,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+
+<!-- SUIT 76 -->
+<div class="card">
+<img src="Royal Prestige Suit.jpg">
+<div class="content">
+<h3>Royal Prestige Suit</h3>
+<div class="price">₦520,000</div>
+<button class="cart-btn">Add To Cart</button>
+</div>
+</div>
+</div>
+
+</section>
+
+<footer>
+<h3>UrbanWear Fashion</h3>
+<p>Luxury Double Breasted Collection</p>
+</footer>
+
+</body>
+</html>
